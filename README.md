@@ -24,3 +24,9 @@ knows the truth. Regimes see routine observations and must learn the rest.
     conda env create -f environment.yml
     conda run -n gcta python -m pytest tests
     conda run -n gcta python stage5.py confirm 30
+
+## Where this came from
+
+Until December 24, 2026 this was the `gctasim` folder of https://github.com/jeffshrager/gcta, which holds
+earlier work on GCTA. Its history came along, but the commits have new ids: the `commit` recorded
+in each `runs/*/params.json` up to that date refers to the old repository.
